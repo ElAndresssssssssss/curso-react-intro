@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/curso-react-intro/static/css/main.dcae214d.css",
+    "main.js": "/curso-react-intro/static/js/main.7b927958.js",
+    "index.html": "/curso-react-intro/index.html",
+    "static/media/delete.svg": "/curso-react-intro/static/media/delete.ffede8c3f67f444e171b9b3ea432c17d.svg",
+    "static/media/check.svg": "/curso-react-intro/static/media/check.1cd1a8cfeb3e57068028ed449d41d236.svg",
+    "main.dcae214d.css.map": "/curso-react-intro/static/css/main.dcae214d.css.map",
+    "main.7b927958.js.map": "/curso-react-intro/static/js/main.7b927958.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dcae214d.css",
+    "static/js/main.7b927958.js"
+  ]
+}
